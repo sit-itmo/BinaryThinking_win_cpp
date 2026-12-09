@@ -18,6 +18,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "include", "include", "{02EA
 		include\doom_module.h = include\doom_module.h
 	EndProjectSection
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cpp_lesson4", "cpp_lesson4\cpp_lesson4.vcxproj", "{01F57F80-794E-4F04-B5C1-C80491FCDC34}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -66,6 +68,14 @@ Global
 		{78F9C2DF-6252-40FA-A755-8BF832796CF9}.Release|x64.Build.0 = Release|x64
 		{78F9C2DF-6252-40FA-A755-8BF832796CF9}.Release|x86.ActiveCfg = Release|Win32
 		{78F9C2DF-6252-40FA-A755-8BF832796CF9}.Release|x86.Build.0 = Release|Win32
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Debug|x64.ActiveCfg = Debug|x64
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Debug|x64.Build.0 = Debug|x64
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Debug|x86.ActiveCfg = Debug|Win32
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Debug|x86.Build.0 = Debug|Win32
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Release|x64.ActiveCfg = Release|x64
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Release|x64.Build.0 = Release|x64
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Release|x86.ActiveCfg = Release|Win32
+		{01F57F80-794E-4F04-B5C1-C80491FCDC34}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
