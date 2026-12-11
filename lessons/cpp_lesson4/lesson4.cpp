@@ -3,7 +3,7 @@
 
 #define FULL
 
-#ifdef SIMPLE
+#ifdef C
 struct A
 {
 	int x;
