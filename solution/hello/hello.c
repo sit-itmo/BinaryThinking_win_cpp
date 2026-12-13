@@ -18,6 +18,7 @@ int BEGIN()
 {
 	return 0;
 }
+//enum { AAA = sizeof(int) ? 8 : 9 };
 
 int add_magic(int x, int y)
 {
