@@ -34,6 +34,12 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cpp_seh_example", "cpp_seh_
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "minipvm", "minipvm\minipvm.vcxproj", "{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "overflow", "overflow\overflow.vcxproj", "{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ropexample", "ropexample\ropexample.vcxproj", "{AB76E4C4-9229-468C-A6FC-6E979F87B087}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "overflow_task", "overflow_task\overflow_task.vcxproj", "{5A2D7DDA-8B44-466A-9261-D61AA509FADE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -146,6 +152,30 @@ Global
 		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x64.Build.0 = Release|x64
 		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x86.ActiveCfg = Release|Win32
 		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x86.Build.0 = Release|Win32
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Debug|x64.ActiveCfg = Debug|x64
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Debug|x64.Build.0 = Debug|x64
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Debug|x86.ActiveCfg = Debug|Win32
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Debug|x86.Build.0 = Debug|Win32
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Release|x64.ActiveCfg = Release|x64
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Release|x64.Build.0 = Release|x64
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Release|x86.ActiveCfg = Release|Win32
+		{BFF50F8E-B20A-4E77-966F-D25B0C95F18A}.Release|x86.Build.0 = Release|Win32
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Debug|x64.ActiveCfg = Debug|x64
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Debug|x64.Build.0 = Debug|x64
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Debug|x86.ActiveCfg = Debug|Win32
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Debug|x86.Build.0 = Debug|Win32
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Release|x64.ActiveCfg = Release|x64
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Release|x64.Build.0 = Release|x64
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Release|x86.ActiveCfg = Release|Win32
+		{AB76E4C4-9229-468C-A6FC-6E979F87B087}.Release|x86.Build.0 = Release|Win32
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Debug|x64.ActiveCfg = Debug|x64
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Debug|x64.Build.0 = Debug|x64
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Debug|x86.ActiveCfg = Debug|Win32
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Debug|x86.Build.0 = Debug|Win32
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Release|x64.ActiveCfg = Release|x64
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Release|x64.Build.0 = Release|x64
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Release|x86.ActiveCfg = Release|Win32
+		{5A2D7DDA-8B44-466A-9261-D61AA509FADE}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
