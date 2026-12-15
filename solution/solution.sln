@@ -30,6 +30,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cpp_lesson8", "cpp_lesson8\
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cpp_exceptions", "cpp_exceptions\cpp_exceptions.vcxproj", "{DF3DA5E0-F58D-4F20-BA21-E3D003F847F0}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cpp_seh_example", "cpp_seh_example\cpp_seh_example.vcxproj", "{805CEF33-ABAB-4562-91CA-6560E7338796}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "minipvm", "minipvm\minipvm.vcxproj", "{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -126,6 +130,22 @@ Global
 		{DF3DA5E0-F58D-4F20-BA21-E3D003F847F0}.Release|x64.Build.0 = Release|x64
 		{DF3DA5E0-F58D-4F20-BA21-E3D003F847F0}.Release|x86.ActiveCfg = Release|Win32
 		{DF3DA5E0-F58D-4F20-BA21-E3D003F847F0}.Release|x86.Build.0 = Release|Win32
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Debug|x64.ActiveCfg = Debug|x64
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Debug|x64.Build.0 = Debug|x64
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Debug|x86.ActiveCfg = Debug|Win32
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Debug|x86.Build.0 = Debug|Win32
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Release|x64.ActiveCfg = Release|x64
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Release|x64.Build.0 = Release|x64
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Release|x86.ActiveCfg = Release|Win32
+		{805CEF33-ABAB-4562-91CA-6560E7338796}.Release|x86.Build.0 = Release|Win32
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Debug|x64.ActiveCfg = Debug|x64
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Debug|x64.Build.0 = Debug|x64
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Debug|x86.ActiveCfg = Debug|Win32
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Debug|x86.Build.0 = Debug|Win32
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x64.ActiveCfg = Release|x64
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x64.Build.0 = Release|x64
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x86.ActiveCfg = Release|Win32
+		{ECB230F5-D07E-45BC-BBFE-08FFF67DADA2}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

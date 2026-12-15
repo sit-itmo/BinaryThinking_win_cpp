@@ -1,0 +1,2 @@
+
+Call C:\sources\BinaryThinking_win_cpp\solution\cpp_exceptions\exceptions.cpp:91!
